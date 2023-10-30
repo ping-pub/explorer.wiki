@@ -48,7 +48,7 @@ block
 └── [height].vue // other sub feature. here shows block information by its height
 ```
 
-# Entrypoint Of Module:
+# Entry Of Module:
 `index.vue` includes three parts: 
 ```vue
 <script lang="ts" setup>
